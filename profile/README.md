@@ -1,23 +1,17 @@
-# Remora LLC — Syntax: AI-Powered Document Editor
+## Overview
 
-Welcome to the official GitHub repository for **Remora LLC**, creators of [Syntax](https://remora.llc/#syntax)—an AI-powered document editor designed to help you write original, high-quality work with the support of responsible AI.
+Remora LLC builds Syntax, a writing platform for college courses. Students draft, revise, and cite sources in Syntax. Instructors can replay those edits alongside the submitted paper.
 
-## About Syntax
+Four students founded Remora while studying at Purdue University. Remora is an independent company.
 
-**Syntax** is an AI writing assistant that guides users through every stage of the writing process. Syntax encourages critical thinking and helps users produce authentic, original documents.
+## Reviewing a draft in Syntax
 
-## Features
+In [our sample assignment](https://remora.llc/), a student argues that the campus library should stay open later. In the next draft, they narrow the claim to weekdays and cite a survey of students who study after work.
 
-- **Real-Time AI Assistance:** Get instant feedback and suggestions as you write.
-- **Writing Enhancements:** Improve grammar, style, clarity, and tone while maintaining your unique voice.
-- **Data Visualizations:** Generate charts and graphs directly in your document.
-- **Revision History:** Track all changes and revisions for transparency.
-- **Document Analysis:** Upload and analyze files with AI-powered tools.
+With Document Replay, an instructor can revisit that change and leave a question on the passage. *What did the survey tell you about weekdays compared with weekends?*
 
-## Get Started
+## In the classroom
 
-Visit our website: [remora.llc](https://remora.llc)
-
----
-
-*Empower your writing with Syntax—where originality meets responsible AI.*
+- Instructors can assign writing through Canvas or Brightspace.
+- Students can show how they developed an argument across drafts.
+- Instructors can use the writing history to discuss AI use with students and apply their course policies.
