@@ -2,4 +2,4 @@
 
 ## Unreleased
 
-- Updated the organization profile to explain how students and instructors use Syntax to review revisions and discuss writing.
+- Updated the GitHub profile to introduce Remora's founders, purpose, and work with students and educators.

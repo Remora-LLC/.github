@@ -1,17 +1,11 @@
 ## Overview
 
-Remora LLC builds Syntax, a writing platform for college courses. Students draft, revise, and cite sources in Syntax. Instructors can replay those edits alongside the submitted paper.
+Remora LLC is an independent, student-led education technology company. Four students founded Remora while studying at Purdue University.
 
-Four students founded Remora while studying at Purdue University. Remora is an independent company.
+We build software for college classrooms. As students, we see one side of an assignment. Working with instructors helps us understand the other, from deciding what skills to assess to giving feedback that students can use.
 
-## Reviewing a draft in Syntax
+One challenge we share is understanding how AI fits into coursework. We built Syntax so students can show how they developed a paper and instructors can discuss specific revisions with them.
 
-In [our sample assignment](https://remora.llc/), a student argues that the campus library should stay open later. In the next draft, they narrow the claim to weekdays and cite a survey of students who study after work.
+We test our software in real courses. What students and instructors tell us during those trials shapes what we build next.
 
-With Document Replay, an instructor can revisit that change and leave a question on the passage. *What did the survey tell you about weekdays compared with weekends?*
-
-## In the classroom
-
-- Instructors can assign writing through Canvas or Brightspace.
-- Students can show how they developed an argument across drafts.
-- Instructors can use the writing history to discuss AI use with students and apply their course policies.
+[Visit remora.llc](https://remora.llc/)
