@@ -1,23 +1,11 @@
-# Remora LLC — Syntax: AI-Powered Document Editor
+## Overview
 
-Welcome to the official GitHub repository for **Remora LLC**, creators of [Syntax](https://remora.llc/#syntax)—an AI-powered document editor designed to help you write original, high-quality work with the support of responsible AI.
+Remora LLC is an independent, student-led education technology company. Four students founded Remora while studying at Purdue University.
 
-## About Syntax
+We build software for college classrooms. As students, we see one side of an assignment. Working with instructors helps us understand the other, from deciding what skills to assess to giving feedback that students can use.
 
-**Syntax** is an AI writing assistant that guides users through every stage of the writing process. Syntax encourages critical thinking and helps users produce authentic, original documents.
+One challenge we share is understanding how AI fits into coursework. We built Syntax so students can show how they developed a paper and instructors can discuss specific revisions with them.
 
-## Features
+We test our software in real courses. What students and instructors tell us during those trials shapes what we build next.
 
-- **Real-Time AI Assistance:** Get instant feedback and suggestions as you write.
-- **Writing Enhancements:** Improve grammar, style, clarity, and tone while maintaining your unique voice.
-- **Data Visualizations:** Generate charts and graphs directly in your document.
-- **Revision History:** Track all changes and revisions for transparency.
-- **Document Analysis:** Upload and analyze files with AI-powered tools.
-
-## Get Started
-
-Visit our website: [remora.llc](https://remora.llc)
-
----
-
-*Empower your writing with Syntax—where originality meets responsible AI.*
+[Visit remora.llc](https://remora.llc/)
